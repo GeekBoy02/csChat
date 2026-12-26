@@ -20,8 +20,9 @@ for commands when connected.
 - reload Quests from Json file at request ( so that quest can be updated and changed regardless of the server running and users questing)
 - check if Quest Enemies are created correctly and work correctly in game (high prio)
 - implement new itemDB compatible with WorldEditor
-- test items rework
+- test the reworked items and item modifcation system (high prio)
 - add inventory size / item limit
+- add bank / stash
 - add quest items
 - add "Escalations" (Escalations are quests that have a rare chance of appearing when killing and enemy or completing a specific quest, they are triggerd by using quest items in specific loactions)
 - add a location selection feature to the "move" command (if locations are connected, right now "ethical" moving is only possible trough quest)

@@ -5,6 +5,7 @@ using System.Text;
 using System.Threading;
 using System.Collections.Concurrent; // Import concurrent namespace
 using System.Text.Json;
+using System.Text.Json.Serialization;
 
 namespace SocketChatServer
 {
@@ -116,7 +117,7 @@ namespace SocketChatServer
                         JsonSerializerOptions options = new JsonSerializerOptions
                         {
                             WriteIndented = true, // Write indented json for readability
-                            IgnoreNullValues = true // Ignore null values in the object
+                            DefaultIgnoreCondition = JsonIgnoreCondition.WhenWritingNull
                         };
                         // Serialize the user object to json format using the options
                         string json = JsonSerializer.Serialize(user, options);
@@ -136,7 +137,7 @@ namespace SocketChatServer
                         JsonSerializerOptions options = new JsonSerializerOptions
                         {
                             WriteIndented = true, // Write indented json for readability
-                            IgnoreNullValues = true // Ignore null values in the object
+                            DefaultIgnoreCondition = JsonIgnoreCondition.WhenWritingNull
                         };
                         // Serialize the user object to json format using the options
                         string json = JsonSerializer.Serialize(user, options);

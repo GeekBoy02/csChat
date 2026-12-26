@@ -332,7 +332,7 @@ namespace SocketServer
             JsonSerializerOptions options = new JsonSerializerOptions
             {
                 WriteIndented = true, // Write indented json for readability
-                IgnoreNullValues = true // Ignore null values in the object
+                DefaultIgnoreCondition = JsonIgnoreCondition.WhenWritingNull
             };
             // Serialize the user object to json format using the options
             string json = JsonSerializer.Serialize(user, options);
@@ -351,7 +351,7 @@ namespace SocketServer
                 JsonSerializerOptions options = new JsonSerializerOptions // Create a json serializer options object with some settings
                 {
                     WriteIndented = true, // Write indented json for readability
-                    IgnoreNullValues = true // Ignore null values in the object
+                    DefaultIgnoreCondition = JsonIgnoreCondition.WhenWritingNull
                 };
                 string json = JsonSerializer.Serialize(user, options);// Serialize the user object to json format using the options
                 Directory.CreateDirectory("users");
@@ -367,7 +367,7 @@ namespace SocketServer
                 JsonSerializerOptions options = new JsonSerializerOptions // Create a json serializer options object with some settings
                 {
                     WriteIndented = true, // Write indented json for readability
-                    IgnoreNullValues = true // Ignore null values in the object
+                    DefaultIgnoreCondition = JsonIgnoreCondition.WhenWritingNull
                 };
                 string json = JsonSerializer.Serialize(user, options);// Serialize the user object to json format using the options
                 Directory.CreateDirectory("users");
@@ -380,7 +380,7 @@ namespace SocketServer
             JsonSerializerOptions options = new JsonSerializerOptions
             {
                 WriteIndented = true, // Write indented json for readability
-                IgnoreNullValues = true, // Ignore null values in the object
+                DefaultIgnoreCondition = JsonIgnoreCondition.WhenWritingNull,
                 IncludeFields = true
             };
             // Serialize the user object to json format using the options

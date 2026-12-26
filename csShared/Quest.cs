@@ -119,7 +119,7 @@ namespace SocketServer
             JsonSerializerOptions options = new JsonSerializerOptions
             {
                 WriteIndented = true, // Write indented json for readability
-                IgnoreNullValues = true // Ignore null values in the object
+                DefaultIgnoreCondition = JsonIgnoreCondition.WhenWritingNull
             };
             // Serialize the user object to json format using the options
             string json = JsonSerializer.Serialize(quest, options);
@@ -140,7 +140,7 @@ namespace SocketServer
             JsonSerializerOptions options = new JsonSerializerOptions
             {
                 WriteIndented = true, // Write indented json for readability
-                IgnoreNullValues = true // Ignore null values in the object
+                DefaultIgnoreCondition = JsonIgnoreCondition.WhenWritingNull
             };
             // Serialize the user object to json format using the options
             string json = JsonSerializer.Serialize(quest, options);
